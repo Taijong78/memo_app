@@ -1,0 +1,10 @@
+.memo-content {
+  white-space: pre-wrap;
+  color: #1f2937;
+}
+
+.memo-meta {
+  font-size: 0.72rem;
+  line-height: 1.35;
+  color: #6b7280;
+}

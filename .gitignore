@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# production
+build/
+
+# misc
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env files
+.env
+.env.*
+!.env.example
+
+# prisma
+server/prisma/migrations/
+
+# local runtime logs
+*.log
